@@ -1,0 +1,7 @@
+Sentence,Expected Sentiment,Predicted Sentiment,Correct
+The food was delicious and the service was excellent.,Positive,Positive,True
+The product stopped working after two days.,Negative,Negative,True
+I really enjoyed watching this movie.,Positive,Positive,True
+The staff were rude and unhelpful.,Negative,Negative,True
+I would not recommend this product.,Negative,Negative,True
+The movie was not bad at all.,Positive,Negative,False

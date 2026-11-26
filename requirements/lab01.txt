@@ -15,6 +15,9 @@ scikit-learn==1.9.1
 matplotlib==3.11.2
 seaborn==0.13.2
 
+# Evidence verification
+pillow==13.0.0
+
 # Notebook environment
 notebook==7.6.5
 ipykernel==7.4.0

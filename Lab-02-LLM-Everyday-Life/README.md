@@ -1,4 +1,4 @@
-﻿# Lab 02 – LLMs in Everyday Life: FocusMate
+# Lab 02 – LLMs in Everyday Life: FocusMate
 
 **Module:** PUSL3205 – Large Language Models and Generative AI  
 **Student Name:** P G N Theekshana  
@@ -232,15 +232,15 @@ The group activity produced the FocusMate design proposal. The full list of outp
 
 ### 13.1 System Overview
 
-The infographic shows the main components, key features, AI capabilities and an example use-case flow.
+This infographic presents our conceptual visual mock-up of FocusMate, including the proposed mobile application interface, smart headset and eye-tracking camera. It also illustrates the key features, AI capabilities and an example use-case flow.
 
-![FocusMate System Overview](screenshots/FocusMate_%20AI%20Student%20Focus%20System.png)
+![FocusMate System Overview](screenshots/focusmate-system-overview.png)
 
 ### 13.2 System Architecture
 
 The diagram shows the input components, data collection and preprocessing, the AI Processing Engine, the Adaptive Focus Engine and the system outputs.
 
-![FocusMate System Architecture](screenshots/FocusMate%20System%20Architecture%20Infographic.png)
+![FocusMate System Architecture](screenshots/focusmate-system-architecture.png)
 
 ## 14. Observations and Critical Analysis
 
@@ -295,8 +295,8 @@ These are proposed technologies and do not imply that a working implementation h
 - `group-activity/group-members.md` – Group member information.
 - `group-activity/activity-outcomes.md` – Outputs and decisions of the group activity.
 - `group-activity/discussion-summary.md` – Summary of the group discussion.
-- `screenshots/FocusMate_ AI Student Focus System.png` – System overview infographic.
-- `screenshots/FocusMate System Architecture Infographic.png` – System architecture diagram.
+- `screenshots/focusmate-system-overview.png` – System overview infographic.
+- `screenshots/focusmate-system-architecture.png` – System architecture diagram.
 
 ## 18. Conclusion
 

@@ -1,0 +1,13 @@
+Dataset Split,Encoding Pattern,Affected Stories,Occurrences,Affected Percentage
+Training,â€™,54,127,3.6
+Training,â€œ,61,183,4.07
+Training,â€,86,504,5.73
+Training,Ã,2,5,0.13
+Training,Â,1,2,0.07
+Training,�,0,0,0.0
+Validation,â€™,14,56,7.0
+Validation,â€œ,16,53,8.0
+Validation,â€,16,162,8.0
+Validation,Ã,0,0,0.0
+Validation,Â,0,0,0.0
+Validation,�,0,0,0.0

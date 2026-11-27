@@ -1,0 +1,3 @@
+Dataset Split,Original Affected,After Initial Cleaning,After Enhanced Cleaning,Reduction (%),Empty Stories,Duplicate Stories
+Training,88,39,2,97.73,0,0
+Validation,16,14,1,93.75,0,0

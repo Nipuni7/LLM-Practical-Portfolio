@@ -1,0 +1,8 @@
+Test,Status,Message
+Empty prompt,PASS,Please enter a story prompt.
+Whitespace prompt,PASS,Please enter a story prompt.
+Zero generation length,PASS,Generation length must be between 1 and 2000.
+Excessive generation length,PASS,Generation length must be between 1 and 2000.
+Invalid temperature,PASS,Temperature must be between 0.1 and 1.5.
+Invalid top-k,PASS,Invalid top-k value.
+Invalid random seed,PASS,Invalid random seed.

@@ -1,0 +1,4 @@
+Model,Parameters,Vocabulary,Strict Loading,Inference Shape,Finite Outputs
+Original,630732,PASS,PASS,"(1, 16, 76)",PASS
+Improved,3270233,PASS,PASS,"(1, 16, 89)",PASS
+Revised,3271772,PASS,PASS,"(1, 16, 92)",PASS

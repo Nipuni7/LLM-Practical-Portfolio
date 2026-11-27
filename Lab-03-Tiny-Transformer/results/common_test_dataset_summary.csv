@@ -1,0 +1,11 @@
+Metric,Value
+Requested test stories,200
+Candidates examined,239
+Empty or short stories excluded,0
+Exact overlaps excluded,12
+Matching prefixes excluded,15
+Unsupported characters excluded,12
+Accepted test stories,200
+Shared vocabulary characters,64
+Exact overlap with used stories,0
+Matching prefixes with used stories,0

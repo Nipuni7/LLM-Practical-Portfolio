@@ -1,0 +1,9 @@
+Metric,Value
+Warm-up batches,5.0
+Measured batches,20.0
+Mean batch time (s),0.04688741500140168
+Peak allocated GPU memory (GiB),0.9806489944458008
+Estimated training time per epoch (min),2.367814457570785
+Estimated 10 epochs (min),23.678144575707847
+Estimated 20 epochs (min),47.356289151415695
+Estimated 30 epochs (min),71.03443372712354

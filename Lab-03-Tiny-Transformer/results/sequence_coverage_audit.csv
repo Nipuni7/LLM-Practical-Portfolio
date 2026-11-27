@@ -1,0 +1,5 @@
+Dataset,Stories,Context Length,Available Targets,Retained Targets,Discarded Targets,Discarded (%)
+Original Training,1500,128,1343221,1248896,94325,7.02
+Original Validation,200,128,173943,161664,12279,7.06
+Improved Training,15000,256,13341863,11429888,1911975,14.33
+Improved Validation,1000,256,891472,761600,129872,14.57

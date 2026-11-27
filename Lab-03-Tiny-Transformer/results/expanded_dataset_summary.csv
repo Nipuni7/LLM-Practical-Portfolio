@@ -1,0 +1,3 @@
+Dataset Split,Examined,Empty,Encoding Issues,Duplicates or Overlap,Accepted
+Training,15067,1,47,19,15000
+Validation,1004,0,3,1,1000

@@ -26,3 +26,5 @@ Thumbs.db
 # Temporary files and logs
 *.tmp
 *.log
+# Lab 03 virtual environment
+.venv-lab03/

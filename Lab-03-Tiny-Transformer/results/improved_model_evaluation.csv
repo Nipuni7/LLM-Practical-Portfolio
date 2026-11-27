@@ -1,0 +1,8 @@
+Metric,Value
+Completed Epochs,30.0
+Best Epoch,30.0
+Trainable Parameters,3270233.0
+Final Training Loss,0.7016066607769363
+Validation Loss,0.6793376590824929
+Validation Perplexity,1.9725707851122911
+Training Time (minutes),57.23435993833312

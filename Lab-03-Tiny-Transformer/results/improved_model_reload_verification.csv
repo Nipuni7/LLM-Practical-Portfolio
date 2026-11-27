@@ -1,0 +1,4 @@
+Metric,Original,Restored
+Validation Loss,0.6793376590824929,0.6793376590824929
+Validation Perplexity,1.9725707851122911,1.9725707851122911
+Trainable Parameters,3270233.0,3270233.0

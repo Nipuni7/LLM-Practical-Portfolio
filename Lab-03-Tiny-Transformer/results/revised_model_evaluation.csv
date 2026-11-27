@@ -1,0 +1,2 @@
+Completed Epochs,Best Epoch,Parameters,Initial Validation Loss,Final Validation Loss,Final Perplexity,Validation Targets,Loss Reduction (%),Successful Updates,Skipped Updates,Skipped Updates (%),Training Time (min),Early Stopping Triggered
+30,30,3271772,4.6589774226391345,0.6589173578350165,1.9326987801298763,852987,85.85703904395045,90864,36,0.039603960396039604,80.68572179999998,False

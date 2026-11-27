@@ -1,0 +1,16 @@
+# Lab 03 - Tiny Transformer Language Model
+# Python 3.11.9
+# Tested environment: NVIDIA RTX 4060, CUDA 12.6
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+torch==2.14.1+cu126
+numpy==2.4.6
+pandas==3.1.1
+matplotlib==3.11.2
+datasets==5.2.0
+tqdm==4.70.1
+gradio==6.32.0
+ftfy==6.3.1
+ipykernel==7.4.0
+ipywidgets==8.1.9

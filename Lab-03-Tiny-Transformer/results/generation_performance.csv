@@ -1,0 +1,3 @@
+Test,Generated Tokens,Streaming Updates,Inference Time (s),Tokens per Second,Status
+Standard generation,400,40,1.6091963999788277,248.57127446050887,PASS
+Extended generation,2000,200,7.250695199996699,275.8356191832351,PASS

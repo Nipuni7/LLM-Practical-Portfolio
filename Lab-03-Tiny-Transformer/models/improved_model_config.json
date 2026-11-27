@@ -1,0 +1,21 @@
+{
+    "vocab_size": 89,
+    "context_length": 256,
+    "embedding_dim": 256,
+    "num_heads": 8,
+    "num_layers": 4,
+    "feedforward_dim": 1024,
+    "dropout_rate": 0.1,
+    "model_name": "StoryForge Improved Transformer",
+    "dataset": "roneneldan/TinyStories",
+    "tokenisation": "character-level",
+    "training_stories": 15000,
+    "validation_stories": 1000,
+    "trainable_parameters": 3270233,
+    "training_epochs": 30,
+    "best_epoch": 30,
+    "validation_loss": 0.6793376590824929,
+    "validation_perplexity": 1.9725707851122911,
+    "unknown_token_id": 0,
+    "seed": 42
+}

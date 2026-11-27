@@ -1,0 +1,9 @@
+{
+    "vocab_size": 92,
+    "context_length": 256,
+    "embedding_dim": 256,
+    "num_heads": 8,
+    "num_layers": 4,
+    "feedforward_dim": 1024,
+    "dropout_rate": 0.1
+}

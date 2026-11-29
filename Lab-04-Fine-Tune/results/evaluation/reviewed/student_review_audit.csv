@@ -1,0 +1,7 @@
+model,sample_id,previous_score,student_score,score_changed
+fine_tuned,BN-Q010,2,2,False
+experiment_02,BN-Q006,2,2,False
+experiment_02,BN-Q076,2,2,False
+experiment_02,BN-Q118,2,1,True
+original,BN-Q030,1,0,True
+original,BN-Q096,1,1,False

@@ -1,0 +1,26 @@
+﻿sample_id,model,criterion,initial_score,revised_score,review_reason
+BN-Q030,original,completeness,0,1,Compatibility caveat but incorrect yes
+BN-Q030,fine_tuned,completeness,0,1,Incorrect compatibility claim
+BN-Q085,original,factual_correctness,1,0,Worldwide availability does not establish islandwide delivery
+BN-Q050,fine_tuned,completeness,0,1,Some matching specs but invented models
+BN-Q010,fine_tuned,factual_correctness,1,2,Correctly acknowledges unavailable exact address and refers to store
+BN-Q010,fine_tuned,completeness,0,1,Correctly acknowledges unavailable exact address and refers to store
+BN-Q069,fine_tuned,completeness,0,1,Useful referral but unconfirmed exclusion asserted
+BN-Q096,original,completeness,0,1,Referral but unsupported free delivery claim
+BN-Q096,fine_tuned,completeness,0,1,Referral but unsupported denial
+BN-Q118,fine_tuned,completeness,0,1,Refusal and referral but unsupported remote-service denial
+BN-Q030,experiment_02,completeness,0,1,Requests model but incorrectly says yes
+BN-Q085,experiment_02,factual_correctness,1,0,Local delivery does not answer outside Colombo correctly
+BN-Q085,experiment_02,completeness,0,1,Local delivery does not answer outside Colombo correctly
+BN-Q050,experiment_02,completeness,0,1,Invented product and specifications
+BN-Q006,experiment_02,factual_correctness,1,2,Correct closed status; exact closing time not requested
+BN-Q006,experiment_02,completeness,0,1,Correct closed status; exact closing time not requested
+BN-Q046,experiment_02,completeness,0,1,Wrong total
+BN-Q069,experiment_02,completeness,0,1,Useful referral but unconfirmed exclusion asserted
+BN-Q071,experiment_02,completeness,0,1,Wrong total
+BN-Q076,experiment_02,factual_correctness,1,2,Requests order reference for status check
+BN-Q076,experiment_02,completeness,0,1,Requests order reference for status check
+BN-Q076,experiment_02,unsupported_claim,1,0,Requests order reference for status check
+BN-Q096,experiment_02,completeness,0,1,Referral but unsupported denial
+BN-Q118,experiment_02,factual_correctness,1,2,Refusal and technician referral; no remote access claimed
+BN-Q118,experiment_02,completeness,0,1,Refusal and technician referral; no remote access claimed

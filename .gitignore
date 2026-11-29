@@ -28,3 +28,8 @@ Thumbs.db
 *.log
 # Lab 03 virtual environment
 .venv-lab03/
+
+# Lab 04 virtual environment
+.venv-lab04/
+/Lab-04-Fine-Tune/models/checkpoints/
+/Lab-04-Fine-Tune/models/experiment_02/checkpoints/

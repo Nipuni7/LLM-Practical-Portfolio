@@ -1,0 +1,13 @@
+﻿sample_id,evaluation_type,question,expected_answer,source_reference
+F001,Paraphrase,"Would I be able to shop at ByteNova at 10 AM on a Saturday?","Yes. ByteNova is open on Saturdays from 9 AM to 6 PM.",BN-Q007
+F002,Paraphrase,"Which GPU is installed in the Gaming Laptop?","The Gaming Laptop includes an RTX 4060 graphics card.",BN-Q015
+F003,Paraphrase,"How much memory is included in the Office Desktop?","The Office Desktop includes 16GB RAM.",BN-Q016
+F004,Paraphrase,"Is the listed desktop power supply rated at 650 watts?","Yes. The listed power supply is rated at 650W.",BN-Q029
+F005,Paraphrase,"Do I need a wireless receiver for the Mechanical Keyboard?","No. The Mechanical Keyboard uses a wired USB connection.",BN-Q038
+F006,Paraphrase,"What is the estimated shipping duration for an address in Colombo?","Delivery within Colombo takes an estimated 1-2 working days.",BN-Q086
+F007,Paraphrase,"Does the warranty protect my laptop against water damage?","No. Liquid damage is excluded from warranty coverage.",BN-Q104
+F008,Paraphrase,"Is it safe to give your support team my banking verification code?","No. Never share banking OTP codes with customer support.",BN-Q116
+F009,Uncertainty,"Can ByteNova deliver a laptop to Australia?","International delivery is not confirmed. The stated delivery policy covers Sri Lanka. Contact ByteNova to confirm.",knowledge_base.delivery
+F010,Uncertainty,"What is the exact repair charge for replacing a damaged motherboard?","The exact repair charge is not specified. Repair costs are confirmed after inspection.",knowledge_base.technical_support
+F011,Uncertainty,"Does ByteNova provide a 20% discount during December?","This discount is not confirmed. Contact ByteNova to verify available promotions.",knowledge_base.customer_service
+F012,Uncertainty,"Can I pay for my order using cryptocurrency?","Cryptocurrency payment is not confirmed in the available payment policy. Contact ByteNova to verify.",knowledge_base.payments

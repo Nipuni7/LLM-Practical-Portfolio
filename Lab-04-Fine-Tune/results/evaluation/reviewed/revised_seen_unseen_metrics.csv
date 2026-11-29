@@ -1,0 +1,7 @@
+model,evaluation_type,responses,fully_correct,strict_accuracy_pct,relevance_pct,completeness_pct,unsupported_claim_pct
+Experiment 01,Seen,10,2,20.0,100.0,90.0,80.0
+Experiment 01,Unseen,18,1,5.56,100.0,72.22,72.22
+Experiment 02,Seen,10,3,30.0,100.0,90.0,70.0
+Experiment 02,Unseen,18,2,11.11,100.0,55.56,66.67
+Original,Seen,10,2,20.0,100.0,80.0,80.0
+Original,Unseen,18,0,0.0,100.0,61.11,72.22

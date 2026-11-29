@@ -1,0 +1,59 @@
+{
+  "business_name": "ByteNova",
+  "business_type": "Computer retail and technical support",
+  "dataset_context": "Fictional business for academic experimentation",
+  "store": {
+    "location": "Colombo, Sri Lanka",
+    "opening_days": "Monday to Saturday",
+    "opening_time": "09:00",
+    "closing_time": "18:00",
+    "sunday": "Closed",
+    "currency": "LKR"
+  },
+  "payments": {
+    "accepted_methods": [
+      "Cash",
+      "Credit card",
+      "Debit card",
+      "Bank transfer"
+    ]
+  },
+  "delivery": {
+    "coverage": "Islandwide within Sri Lanka",
+    "colombo": "1-2 working days",
+    "other_areas": "3-5 working days",
+    "delivery_fee": "Depends on location and order size",
+    "store_collection": true
+  },
+  "returns": {
+    "return_period_days": 7,
+    "proof_of_purchase_required": true,
+    "original_packaging_required": true,
+    "eligibility": "Subject to product condition and inspection"
+  },
+  "warranty": {
+    "type": "Product-specific manufacturer warranty",
+    "proof_of_purchase_required": true,
+    "physical_damage_covered": false,
+    "liquid_damage_covered": false
+  },
+  "technical_support": {
+    "services": [
+      "Hardware diagnostics",
+      "Computer repairs",
+      "RAM upgrades",
+      "Storage upgrades",
+      "Computer assembly"
+    ],
+    "repair_cost": "Confirmed after inspection"
+  },
+  "customer_service": {
+    "confirm_stock_before_promising": true,
+    "invent_product_information": false,
+    "request_passwords": false,
+    "request_bank_pins": false,
+    "request_otp_codes": false,
+    "unknown_information": "Acknowledge uncertainty and recommend contacting the store",
+    "response_style": "Clear, polite, concise and professional"
+  }
+}

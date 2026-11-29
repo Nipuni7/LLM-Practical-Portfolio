@@ -1,0 +1,5 @@
+model,evaluation_type,responses,fully_correct,partially_correct,incorrect,strict_accuracy_pct,relevance_pct,completeness_pct,unsupported_claim_pct
+fine_tuned,Seen,10.0,2.0,2.0,6.0,20.0,100.0,70.0,80.0
+fine_tuned,Unseen,18.0,0.0,8.0,10.0,0.0,100.0,50.0,72.22
+original,Seen,10.0,2.0,3.0,5.0,20.0,100.0,70.0,80.0
+original,Unseen,18.0,0.0,6.0,12.0,0.0,100.0,55.56,72.22

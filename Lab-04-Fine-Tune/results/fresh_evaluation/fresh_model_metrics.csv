@@ -1,0 +1,4 @@
+model,questions,fully_correct,partially_correct,incorrect,strict_accuracy_pct,mean_inference_seconds
+original,12,2,0,10,16.67,5.0592
+experiment_01,12,5,1,6,41.67,2.489
+experiment_02,12,5,2,5,41.67,2.8582

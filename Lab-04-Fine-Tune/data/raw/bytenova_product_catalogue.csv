@@ -1,0 +1,16 @@
+product_id,product_name,category,specifications,price_lkr,warranty_months,recommended_use
+BN-L01,Essential Laptop,Laptop,Intel Core i3; 8GB RAM; 256GB SSD,115000,12,Students and everyday office work
+BN-L02,Performance Laptop,Laptop,Intel Core i5; 16GB RAM; 512GB SSD,185000,24,Programming and multitasking
+BN-L03,Gaming Laptop,Laptop,AMD Ryzen 7; 16GB RAM; 1TB SSD; RTX 4060,345000,24,Gaming and GPU-accelerated workloads
+BN-D01,Office Desktop,Desktop,Intel Core i5; 16GB RAM; 512GB SSD,145000,12,Office and productivity tasks
+BN-D02,Gaming Desktop,Desktop,AMD Ryzen 5; 16GB RAM; 1TB SSD; RTX 4060,295000,24,Gaming and graphics workloads
+BN-C01,8GB DDR4 Desktop RAM,Component,8GB DDR4 DIMM,6500,36,Compatible desktop memory upgrades
+BN-C02,16GB DDR4 Desktop RAM,Component,16GB DDR4 DIMM,12000,36,Compatible desktop memory upgrades
+BN-C03,512GB NVMe SSD,Component,512GB M.2 NVMe SSD,12500,36,Compatible storage upgrades
+BN-C04,1TB NVMe SSD,Component,1TB M.2 NVMe SSD,21500,36,Compatible high-capacity storage upgrades
+BN-C05,650W Power Supply,Component,650W ATX PSU,18500,24,Compatible desktop power supply replacement
+BN-A01,Wireless Mouse,Accessory,2.4GHz USB wireless connection,3500,12,Everyday computer use
+BN-A02,Mechanical Keyboard,Accessory,Wired USB mechanical keyboard,9500,12,Typing and gaming
+BN-A03,24-inch Full HD Monitor,Accessory,24-inch display; 1920x1080; HDMI,38500,24,Office work and general productivity
+BN-A04,USB-C Hub,Accessory,USB-C connection; USB-A; HDMI,7500,12,Compatible laptop connectivity expansion
+BN-A05,Laptop Cooling Pad,Accessory,USB-powered cooling fans,5500,6,Laptop cooling assistance

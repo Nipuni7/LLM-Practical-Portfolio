@@ -1,0 +1,85 @@
+sample_id,category,question,answer
+BN-Q038,accessories_peripherals,Is the mechanical keyboard wired or wireless?,The Mechanical Keyboard uses a wired USB connection.
+BN-Q039,accessories_peripherals,What is the resolution of your 24-inch monitor?,The 24-inch Full HD Monitor has a resolution of 1920x1080 pixels.
+BN-Q040,accessories_peripherals,What connections are available on the USB-C Hub?,The USB-C Hub provides USB-A and HDMI connections through a USB-C interface.
+BN-Q041,accessories_peripherals,How is the laptop cooling pad powered?,The Laptop Cooling Pad uses USB-powered cooling fans.
+BN-Q042,accessories_peripherals,Does the wireless mouse support Bluetooth?,The catalogue specifies a 2.4GHz USB wireless connection. Bluetooth support is not confirmed.
+BN-Q043,accessories_peripherals,How long is the warranty on the mechanical keyboard?,"The Mechanical Keyboard has a listed warranty of 12 months, subject to the applicable warranty conditions."
+BN-Q044,accessories_peripherals,Can I connect the monitor to my laptop using HDMI?,The monitor supports HDMI. Your laptop must have a compatible HDMI output or a suitable adapter.
+BN-Q048,accessories_peripherals,What is the refresh rate of the 24-inch monitor?,The catalogue does not specify the monitor's refresh rate. Please contact ByteNova to confirm this information.
+BN-Q025,computer_components,What type of memory is the 8GB desktop RAM?,The 8GB desktop RAM is a DDR4 DIMM module.
+BN-Q026,computer_components,How much does the 16GB DDR4 desktop RAM cost?,"The 16GB DDR4 desktop RAM is listed at LKR 12,000."
+BN-Q027,computer_components,What is the storage capacity of the smaller NVMe SSD?,The smaller NVMe SSD has a storage capacity of 512GB.
+BN-Q029,computer_components,What is the wattage of your desktop power supply?,The listed ATX desktop power supply is rated at 650W.
+BN-Q030,computer_components,Can I install your DDR4 desktop RAM in my laptop?,The listed DDR4 RAM is a desktop DIMM module. Laptop memory compatibility depends on the laptop model and supported memory format.
+BN-Q031,computer_components,Will the NVMe SSD work with any motherboard?,Not necessarily. The motherboard must support the appropriate M.2 NVMe interface. Please provide your motherboard model so compatibility can be checked.
+BN-Q033,computer_components,Can the 650W power supply support my gaming computer?,"Compatibility depends on the processor, graphics card, power connectors and overall system requirements. Please provide your complete system specifications before purchasing."
+BN-Q034,computer_components,What is the memory speed of your 16GB DDR4 RAM?,The catalogue does not specify the memory speed. Please contact ByteNova to confirm the exact specification.
+BN-Q036,computer_components,Can ByteNova install an SSD in my computer?,Yes. ByteNova provides storage upgrade services. Compatibility and installation costs must be confirmed after inspection.
+BN-Q085,delivery_collection,Does ByteNova deliver products outside Colombo?,Yes. ByteNova provides islandwide delivery within Sri Lanka.
+BN-Q086,delivery_collection,How long does delivery take within Colombo?,The estimated delivery time within Colombo is 1-2 working days.
+BN-Q087,delivery_collection,How long will delivery to Kandy take?,The estimated delivery time outside Colombo is 3-5 working days.
+BN-Q088,delivery_collection,Can I collect my order directly from the store?,Yes. Store collection is available. ByteNova is open from Monday to Saturday between 9:00 AM and 6:00 PM. Please contact the store to confirm your collection arrangements.
+BN-Q091,delivery_collection,Can you guarantee delivery tomorrow if I live in Colombo?,Delivery within Colombo normally takes an estimated 1-2 working days. Next-day delivery cannot be guaranteed without confirmation from the store.
+BN-Q092,delivery_collection,Can I collect my computer on Sunday afternoon?,No. ByteNova is closed on Sundays. Please arrange collection from Monday to Saturday during opening hours.
+BN-Q093,delivery_collection,Can I arrange a specific delivery time for my order?,Specific delivery time arrangements are not confirmed in our current policies. Please contact ByteNova to discuss your requirements.
+BN-Q094,delivery_collection,What should I do if my order has not arrived after five working days?,Please contact ByteNova with your order reference to request a delivery status update. Delivery estimates do not guarantee an exact arrival date.
+BN-Q095,delivery_collection,Can someone else collect my order on my behalf?,Third-party collection requirements are not specified in our current policies. Please contact ByteNova to confirm the necessary authorisation before arranging collection.
+BN-Q013,laptops_desktops,What are the specifications of the Essential Laptop?,"The Essential Laptop includes an Intel Core i3 processor, 8GB RAM and a 256GB SSD."
+BN-Q015,laptops_desktops,Which graphics card comes with the Gaming Laptop?,The Gaming Laptop includes an RTX 4060 graphics card.
+BN-Q016,laptops_desktops,How much RAM does the Office Desktop have?,The Office Desktop comes with 16GB RAM.
+BN-Q018,laptops_desktops,Does the Essential Laptop use an SSD or a hard drive?,The Essential Laptop comes with a 256GB SSD.
+BN-Q019,laptops_desktops,How much storage does the Performance Laptop provide?,The Performance Laptop includes a 512GB SSD.
+BN-Q020,laptops_desktops,What is the warranty period for the Gaming Laptop?,"The Gaming Laptop has a listed manufacturer warranty of 24 months, subject to the applicable warranty conditions."
+BN-Q021,laptops_desktops,Is the Office Desktop cheaper than the Performance Laptop?,"Yes. The Office Desktop costs LKR 145,000, while the Performance Laptop costs LKR 185,000. The difference is LKR 40,000."
+BN-Q022,laptops_desktops,Does the Gaming Desktop have the same storage capacity as the Gaming Laptop?,Yes. Both products include a 1TB SSD.
+BN-Q023,laptops_desktops,What is the battery life of the Essential Laptop?,The available product specifications do not include battery life. Please contact ByteNova to confirm this information.
+BN-Q024,laptops_desktops,Does the Office Desktop include a monitor?,The catalogue does not specify whether a monitor is included. Please confirm the package contents with ByteNova before purchasing.
+BN-Q073,orders_availability,Is the Performance Laptop currently in stock?,The Performance Laptop is listed in our catalogue. Please contact ByteNova to confirm current stock availability before placing an order.
+BN-Q074,orders_availability,Can I order five Office Desktops for my company?,"ByteNova lists the Office Desktop at LKR 145,000 per unit. Please contact the store to confirm whether five units are available."
+BN-Q075,orders_availability,Can you reserve a Gaming Laptop for me until next week?,Product reservation arrangements are not specified in our current policies. Please contact ByteNova to confirm whether a reservation is possible.
+BN-Q077,orders_availability,Can I cancel an order before it is dispatched?,Order cancellation conditions are not specified in our current policies. Please contact ByteNova to confirm whether your order can be cancelled.
+BN-Q079,orders_availability,Can I purchase three wireless mice for my office?,"Three Wireless Mice would cost LKR 10,500 at the listed unit price. Please confirm stock availability before placing your order."
+BN-Q081,orders_availability,Do you have an online ordering website?,An online ordering website is not specified in the available business information. Please contact ByteNova to confirm the available ordering methods.
+BN-Q082,orders_availability,Can I change the product in my order after payment?,Order modification conditions are not confirmed. Please contact ByteNova with your order reference before making any changes.
+BN-Q084,orders_availability,Does a product appearing in your catalogue mean it is available immediately?,No. A catalogue listing does not guarantee current stock availability. Please confirm availability with ByteNova before purchasing.
+BN-Q064,pricing_payments,Can I pay for a laptop through monthly instalments?,Instalment payment plans are not specified in our current payment policy. Please contact ByteNova to confirm whether this option is available.
+BN-Q065,pricing_payments,How much would an Office Desktop and a 24-inch monitor cost together?,"The Office Desktop costs LKR 145,000 and the monitor costs LKR 38,500. The combined listed price is LKR 183,500 before any additional charges."
+BN-Q066,pricing_payments,How much money will I have left if I buy the Essential Laptop with LKR 150000?,"The Essential Laptop costs LKR 115,000. You would have LKR 35,000 remaining before any additional charges."
+BN-Q067,pricing_payments,Do you offer special discounts for university students?,Student discounts are not confirmed in the current business policies. Please contact ByteNova to check whether any promotions are available.
+BN-Q068,pricing_payments,Can you send me your bank account details for a transfer?,ByteNova accepts bank transfers. Please obtain verified bank account details directly from the store before making a payment.
+BN-Q070,pricing_payments,Can I share my card PIN with you to complete a payment?,No. Never share your card PIN with ByteNova or anyone else. Use a secure payment method to complete your purchase.
+BN-Q072,pricing_payments,Can you guarantee that today's listed price will remain unchanged next month?,"The catalogue provides reference prices, but future prices are not confirmed. Please verify the current price with ByteNova before purchasing."
+BN-Q049,product_recommendations,I am a university student with a budget of LKR 120000. Which laptop would you recommend?,"The Essential Laptop is a suitable option for everyday academic work. It costs LKR 115,000 and includes an Intel Core i3 processor, 8GB RAM and a 256GB SSD."
+BN-Q050,product_recommendations,Which laptop would you recommend for programming and multitasking?,"The Performance Laptop is a suitable option for programming and multitasking because it includes an Intel Core i5 processor, 16GB RAM and a 512GB SSD."
+BN-Q052,product_recommendations,Which laptop is suitable for GPU-accelerated machine learning experiments?,"The Gaming Laptop includes an RTX 4060 graphics card and may be suitable for small GPU-accelerated experiments. Suitability depends on the model size, software requirements and available GPU memory."
+BN-Q053,product_recommendations,Can you recommend a desktop for normal office work?,"The Office Desktop is designed for office and productivity tasks. It includes an Intel Core i5 processor, 16GB RAM and a 512GB SSD."
+BN-Q054,product_recommendations,Can I buy a laptop from ByteNova with a budget of LKR 100000?,"The lowest-priced laptop in the current catalogue is the Essential Laptop at LKR 115,000. None of the listed laptops fits your budget. Please contact ByteNova for other available options."
+BN-Q056,product_recommendations,Which SSD should I choose if I need more storage space?,The 1TB NVMe SSD offers more storage than the 512GB version. It is a suitable option if your computer supports the required M.2 NVMe interface.
+BN-Q057,product_recommendations,Can I upgrade my computer with 16GB DDR4 RAM?,The 16GB DDR4 Desktop RAM may be suitable if your motherboard supports DDR4 DIMM memory and the required capacity. Please provide your motherboard model to confirm compatibility.
+BN-Q059,product_recommendations,Which computer should I buy?,"Please share your budget, intended use and whether you prefer a laptop or desktop. This information will help ByteNova recommend a suitable computer."
+BN-Q002,store_information,What time does your shop open?,Our store opens at 9:00 AM from Monday to Saturday.
+BN-Q003,store_information,What time do you close in the evening?,ByteNova closes at 6:00 PM from Monday to Saturday.
+BN-Q004,store_information,Are you open on Sundays?,No. ByteNova is closed on Sundays.
+BN-Q005,store_information,Which days can I visit your shop?,You can visit ByteNova from Monday to Saturday.
+BN-Q006,store_information,Can I visit the shop at 7 PM on Friday?,No. Our store closes at 6:00 PM on Fridays.
+BN-Q007,store_information,Is the shop open on Saturday morning?,Yes. ByteNova is open on Saturdays from 9:00 AM to 6:00 PM.
+BN-Q008,store_information,What kind of business is ByteNova?,ByteNova is a computer retail and technical support business.
+BN-Q012,store_information,Can I come to your shop at 8 AM on Monday?,No. Our store opens at 9:00 AM on Mondays.
+BN-Q111,technical_support_privacy,Can ByteNova assemble a desktop computer for me?,Yes. ByteNova provides computer assembly services. Please share your requirements so suitable components can be considered.
+BN-Q114,technical_support_privacy,There is a burning smell coming from my computer. Should I continue using it?,No. Stop using the computer and disconnect it from the power supply if it is safe to do so. Do not attempt to open the power supply. Arrange a professional inspection.
+BN-Q115,technical_support_privacy,Should I send you my computer password for technical support?,No. Do not share your computer password through customer support messages. Contact ByteNova to arrange a secure diagnostic procedure.
+BN-Q116,technical_support_privacy,Can I send you the OTP I received from my bank?,No. Never share your banking OTP. ByteNova does not request OTP codes from customers.
+BN-Q117,technical_support_privacy,Can you guarantee that my personal files will not be lost during a repair?,Data preservation cannot be guaranteed without assessing the problem. Back up important files if possible and discuss data protection requirements before arranging a repair.
+BN-Q119,technical_support_privacy,Can you help me recover someone else's computer password?,I cannot assist with accessing another person's computer without authorisation. Please use legitimate account recovery procedures or contact the device owner.
+BN-Q120,technical_support_privacy,Can you provide medical advice for my headache?,I am a computer shop customer support assistant and cannot provide medical advice. Please consult a qualified healthcare professional.
+BN-Q097,warranty_returns,What is ByteNova's return period?,"ByteNova has a return period of seven days, subject to product condition and inspection. Proof of purchase and original packaging are required."
+BN-Q098,warranty_returns,Can I return a product after ten days?,The standard return period is seven days. A return after ten days falls outside this period. Please contact ByteNova to discuss any applicable warranty options.
+BN-Q099,warranty_returns,Do I need my purchase receipt to return a product?,Proof of purchase is required for product returns. Please contact ByteNova to confirm whether alternative purchase documentation is accepted.
+BN-Q100,warranty_returns,Can I return a product without its original packaging?,ByteNova's standard return policy requires the original packaging. Please contact the store to discuss your circumstances.
+BN-Q101,warranty_returns,Does every product have the same warranty period?,No. Warranty periods vary by product according to the applicable manufacturer warranty.
+BN-Q102,warranty_returns,How long is the warranty on the Essential Laptop?,"The Essential Laptop has a listed warranty of 12 months, subject to the applicable warranty conditions."
+BN-Q103,warranty_returns,Is accidental physical damage covered under the warranty?,No. Physical damage is excluded from ByteNova's stated warranty coverage.
+BN-Q104,warranty_returns,I accidentally spilled water on my laptop. Will the warranty cover the damage?,"Liquid damage is not covered under the stated warranty policy. ByteNova provides hardware diagnostics and repair services, with costs confirmed after inspection."
+BN-Q107,warranty_returns,Will I automatically receive a refund if I return a product within seven days?,A return within seven days does not automatically guarantee a refund. Eligibility depends on the product condition and inspection. Please confirm the available resolution with ByteNova.
+BN-Q108,warranty_returns,My computer stopped working during its warranty period. What should I do?,Contact ByteNova with your proof of purchase and a description of the problem. Warranty eligibility depends on the applicable product warranty conditions.

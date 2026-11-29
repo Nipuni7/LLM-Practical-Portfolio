@@ -1,0 +1,9 @@
+{
+    "training_examples": 84,
+    "validation_examples": 18,
+    "training_steps": 210,
+    "training_time_seconds": 437.1868243999779,
+    "training_loss": 0.4010086440259502,
+    "best_validation_loss": 1.4338661432266235,
+    "best_checkpoint": "checkpoint-42"
+}

@@ -1,0 +1,4 @@
+model,responses,mean_inference_seconds,mean_generated_tokens,seconds_per_token,tokens_per_second
+Original,28,2.8583,38.7857,0.0737,13.5697
+Experiment 01,28,2.0735,20.1071,0.1031,9.6971
+Experiment 02,28,2.1912,18.6786,0.1173,8.5243

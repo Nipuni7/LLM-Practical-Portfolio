@@ -1,0 +1,4 @@
+model,responses,fully_correct,partially_correct,incorrect,strict_accuracy_pct,relevance_pct,completeness_pct,unsupported_claim_pct
+Original,28,2,7,19,7.14,100.0,67.86,75.0
+Experiment 01,28,3,9,16,10.71,100.0,78.57,75.0
+Experiment 02,28,4,12,12,14.29,100.0,67.86,67.86

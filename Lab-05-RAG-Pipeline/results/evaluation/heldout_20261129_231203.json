@@ -1,0 +1,628 @@
+[
+    {
+        "question_id": "H01",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of the Year 4 MIS Special Award Project?",
+        "answerable": true,
+        "expected_answer": [
+            "IS405.6",
+            "6 credits",
+            "Core"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8
+            }
+        ],
+        "answer": "Here are the answers to the supported parts of the question:\n\n1. What is the module code of the Year 4 MIS Special Award Project?\n\nThe module code of the Year 4 MIS Special Award Project is IS405.6 [S1].\n\n2. What is the credit value of the Year 4 MIS Special Award Project?\n\nThe credit value of the Year 4 MIS Special Award Project is 6 [S1].\n\n3. What is the module type of the Year 4 MIS Special Award Project?\n\nThe module type of the Year 4 MIS Special Award Project is Core and Special Award Project [S1].",
+        "abstained": false,
+        "abstention_correct": true,
+        "retrieval_page_recall": 1.0,
+        "citation_page_recall": 1.0,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8,
+                "programme": "Management Information Systems",
+                "academic_year": 4,
+                "chunk_id": "chunk_0017",
+                "distance": 0.6780140995979309
+            }
+        ],
+        "cited_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8,
+                "programme": "Management Information Systems",
+                "academic_year": 4,
+                "chunk_id": "chunk_0017",
+                "distance": 0.6780140995979309
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "programme": "Management Information Systems"
+                },
+                {
+                    "academic_year": 4
+                }
+            ]
+        },
+        "retrieval_time": 2.1040291999961482,
+        "generation_time": 3.7917588999989675,
+        "total_time": 5.896087499990244,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H02",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of Artificial Intelligence in Year 4 Software Engineering?",
+        "answerable": true,
+        "expected_answer": [
+            "CS403.3",
+            "3 credits",
+            "Elective"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 11
+            }
+        ],
+        "answer": "Here are the answers to the supported parts of the question:\n\n1. What is the module code of Artificial Intelligence in Year 4 Software Engineering?\n\nThe module code of Artificial Intelligence is CS403.3. [S1]\n\n2. What is the credit value of Artificial Intelligence in Year 4 Software Engineering?\n\nThe credit value of Artificial Intelligence is 3. [S1]\n\n3. What is the module type of Artificial Intelligence in Year 4 Software Engineering?\n\nThe module type of Artificial Intelligence is Elective. [S1]",
+        "abstained": false,
+        "abstention_correct": true,
+        "retrieval_page_recall": 1.0,
+        "citation_page_recall": 1.0,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 11,
+                "programme": "Software Engineering",
+                "academic_year": 4,
+                "chunk_id": "chunk_0023",
+                "distance": 0.6054936647415161
+            }
+        ],
+        "cited_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 11,
+                "programme": "Software Engineering",
+                "academic_year": 4,
+                "chunk_id": "chunk_0023",
+                "distance": 0.6054936647415161
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "programme": "Software Engineering"
+                },
+                {
+                    "academic_year": 4
+                }
+            ]
+        },
+        "retrieval_time": 0.017667000007349998,
+        "generation_time": 1.1075729000003776,
+        "total_time": 1.1252830000012182,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H03",
+        "category": "student_services",
+        "question": "In which campus building are banking services available?",
+        "answerable": true,
+        "expected_answer": [
+            "Auditorium Building"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14
+            }
+        ],
+        "answer": "Banking services are available in the Auditorium Building [S2].\n\nThis information is provided in the document: NSBM_International_Course_Guidebook.pdf, Page: 14.",
+        "abstained": false,
+        "abstention_correct": true,
+        "retrieval_page_recall": 1.0,
+        "citation_page_recall": 1.0,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 17,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0075",
+                "distance": 1.1885169744491577
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 0.7045289278030396
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 1,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0042",
+                "distance": 1.2459791898727417
+            },
+            {
+                "source_id": "S4",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0071",
+                "distance": 0.8863468766212463
+            }
+        ],
+        "cited_sources": [
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 0.7045289278030396
+            }
+        ],
+        "metadata_filter": {
+            "strategy": "query_decomposition",
+            "sub_questions": [
+                {
+                    "question": "In",
+                    "filter": null
+                },
+                {
+                    "question": "which campus building are banking services available",
+                    "filter": null
+                }
+            ]
+        },
+        "retrieval_time": 0.038739600000553764,
+        "generation_time": 0.5123518000036711,
+        "total_time": 0.5511374000052456,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H04",
+        "category": "student_services",
+        "question": "How many lanes does the university swimming pool have?",
+        "answerable": true,
+        "expected_answer": [
+            "Six lanes"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 13
+            }
+        ],
+        "answer": "The university swimming pool has six lanes.\n\n[S4]\nDocument: NSBM_International_Course_Guidebook.pdf\nPage: 13\nProgramme: General\n\nThe NSBM recreational complex includes a six-lane swimming pool, a multipurpose indoor sports building, and a gymnasium. Facilities also feature an exercise hall, observation deck, pavilion, and tiered seating for approximately 600 spectators.\n\nNote: The provided source identifier [S4] corresponds to the relevant page in the document.",
+        "abstained": false,
+        "abstention_correct": true,
+        "retrieval_page_recall": 1.0,
+        "citation_page_recall": 1.0,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 1.2524657249450684
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0071",
+                "distance": 1.2575880289077759
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 16,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0074",
+                "distance": 1.285179853439331
+            },
+            {
+                "source_id": "S4",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 13,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0068",
+                "distance": 1.2955340147018433
+            }
+        ],
+        "cited_sources": [
+            {
+                "source_id": "S4",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 13,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0068",
+                "distance": 1.2955340147018433
+            }
+        ],
+        "metadata_filter": null,
+        "retrieval_time": 0.01947440000367351,
+        "generation_time": 1.1788051999901654,
+        "total_time": 1.1983298999984981,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H05",
+        "category": "multi_document",
+        "question": "How long is the mandatory Multimedia internship, and where is the Student Center located?",
+        "answerable": true,
+        "expected_answer": [
+            "90 days",
+            "Building B1"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 18
+            },
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12
+            }
+        ],
+        "answer": "The mandatory Multimedia internship is 90 days long [S3].\n\nThe Student Center is located in Building B1 [S2].",
+        "abstained": false,
+        "abstention_correct": true,
+        "retrieval_page_recall": 1.0,
+        "citation_page_recall": 0.5,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 18,
+                "programme": "Multimedia",
+                "academic_year": 0,
+                "chunk_id": "chunk_0038",
+                "distance": 0.7527956366539001
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0066",
+                "distance": 0.9103128910064697
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 19,
+                "programme": "Multimedia",
+                "academic_year": 3,
+                "chunk_id": "chunk_0041",
+                "distance": 0.7883448600769043
+            },
+            {
+                "source_id": "S4",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 0.931151807308197
+            }
+        ],
+        "cited_sources": [
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0066",
+                "distance": 0.9103128910064697
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 19,
+                "programme": "Multimedia",
+                "academic_year": 3,
+                "chunk_id": "chunk_0041",
+                "distance": 0.7883448600769043
+            }
+        ],
+        "metadata_filter": {
+            "strategy": "query_decomposition",
+            "sub_questions": [
+                {
+                    "question": "How long is the mandatory Multimedia internship",
+                    "filter": {
+                        "programme": "Multimedia"
+                    }
+                },
+                {
+                    "question": "where is the Student Center located",
+                    "filter": null
+                }
+            ]
+        },
+        "retrieval_time": 0.03838880000694189,
+        "generation_time": 0.3415266999945743,
+        "total_time": 0.37996180000482127,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H06",
+        "category": "multi_document",
+        "question": "How many credits is Enterprise Networks in Year 4 Management Information Systems worth, and is it a core module? Where can students buy groceries on campus?",
+        "answerable": true,
+        "expected_answer": [
+            "3 credits",
+            "Core",
+            "Cargills supermarket"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8
+            },
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14
+            }
+        ],
+        "answer": "Here are the supported answers to the question:\n\n**How many credits is Enterprise Networks in Year 4 Management Information Systems worth, and is it a core module?**\n\nEnterprise Networks in Year 4 Management Information Systems is worth 3 credits. [S1] According to the document, \"Module Code Module Name Credit Type Value\" lists \"CN402.3 Enterprise Networks 3 Core\" as a core module.\n\n**Where can students buy groceries on campus?**\n\nStudents can buy groceries on campus at the Cargills supermarket, which is located on campus and offers daily essentials, groceries, and fresh produce. [S2]",
+        "abstained": false,
+        "abstention_correct": true,
+        "retrieval_page_recall": 1.0,
+        "citation_page_recall": 1.0,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8,
+                "programme": "Management Information Systems",
+                "academic_year": 4,
+                "chunk_id": "chunk_0017",
+                "distance": 0.4899691045284271
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0071",
+                "distance": 0.6666767597198486
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 1.0031696557998657
+            },
+            {
+                "source_id": "S4",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0070",
+                "distance": 1.1480224132537842
+            }
+        ],
+        "cited_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8,
+                "programme": "Management Information Systems",
+                "academic_year": 4,
+                "chunk_id": "chunk_0017",
+                "distance": 0.4899691045284271
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0071",
+                "distance": 0.6666767597198486
+            }
+        ],
+        "metadata_filter": {
+            "strategy": "query_decomposition",
+            "sub_questions": [
+                {
+                    "question": "How many credits is Enterprise Networks in Year 4 Management Information Systems worth, and is it a core module",
+                    "filter": {
+                        "$and": [
+                            {
+                                "programme": "Management Information Systems"
+                            },
+                            {
+                                "academic_year": 4
+                            }
+                        ]
+                    }
+                },
+                {
+                    "question": "Where can students buy groceries on campus",
+                    "filter": null
+                }
+            ]
+        },
+        "retrieval_time": 0.041993999999249354,
+        "generation_time": 1.451831400001538,
+        "total_time": 1.4938660000043456,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H07",
+        "category": "unsupported",
+        "question": "What is the exact maximum number of library books a student can borrow at once?",
+        "answerable": false,
+        "expected_answer": [],
+        "expected_sources": [],
+        "answer": "I could not find sufficient information in the available university documents to answer this question.",
+        "abstained": true,
+        "abstention_correct": true,
+        "retrieval_page_recall": null,
+        "citation_page_recall": null,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0066",
+                "distance": 1.0422265529632568
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 1.1182966232299805
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 11,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0064",
+                "distance": 1.1301264762878418
+            },
+            {
+                "source_id": "S4",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 3,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0006",
+                "distance": 1.2165085077285767
+            }
+        ],
+        "cited_sources": [],
+        "metadata_filter": null,
+        "retrieval_time": 0.01962830001139082,
+        "generation_time": 1.1112238999921829,
+        "total_time": 1.1309023999929195,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    },
+    {
+        "question_id": "H08",
+        "category": "unsupported",
+        "question": "What is the exact daily opening time of the university gymnasium?",
+        "answerable": false,
+        "expected_answer": [],
+        "expected_sources": [],
+        "answer": "I could not find sufficient information in the available university documents to answer this question.",
+        "abstained": true,
+        "abstention_correct": true,
+        "retrieval_page_recall": null,
+        "citation_page_recall": null,
+        "retrieved_sources": [
+            {
+                "source_id": "S1",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0071",
+                "distance": 0.9914481043815613
+            },
+            {
+                "source_id": "S2",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0069",
+                "distance": 1.056481122970581
+            },
+            {
+                "source_id": "S3",
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 1,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0001",
+                "distance": 1.2241921424865723
+            },
+            {
+                "source_id": "S4",
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12,
+                "programme": "General",
+                "academic_year": 0,
+                "chunk_id": "chunk_0066",
+                "distance": 1.2355331182479858
+            }
+        ],
+        "cited_sources": [],
+        "metadata_filter": null,
+        "retrieval_time": 0.018890099992859177,
+        "generation_time": 0.40602120000403374,
+        "total_time": 0.4249450000061188,
+        "manual_correct_fields": null,
+        "manual_supplied_fields": null,
+        "manual_review_notes": null,
+        "error": null
+    }
+]

@@ -1,0 +1,17 @@
+﻿question_id,correct_fields,supplied_fields,expected_fields,correctness,completeness,correct_fact_coverage,all_requested_facts_correct,review_notes
+Q01,8,8,10,1.0,0.8,0.8,False,Two module codes missing
+Q02,0,0,10,0,0.0,0.0,False,Incorrect abstention
+Q03,2,3,3,0.6666666666666666,1.0,0.6666666666666666,False,Incorrect module code
+Q04,3,3,3,1.0,1.0,1.0,True,Correct
+Q05,0,0,2,0,0.0,0.0,False,Incorrect abstention
+Q06,2,3,3,0.6666666666666666,1.0,0.6666666666666666,False,Incorrect module type
+Q07,2,2,2,1.0,1.0,1.0,True,Correct
+Q08,0,0,4,0,0.0,0.0,False,Incorrect abstention
+Q09,1,1,1,1.0,1.0,1.0,True,Correct
+Q10,0,0,4,0,0.0,0.0,False,Incorrect abstention
+Q11,2,2,2,1.0,1.0,1.0,True,Page reference inconsistency
+Q12,2,2,2,1.0,1.0,1.0,True,Correct
+Q13,2,2,2,1.0,1.0,1.0,True,Page reference inconsistency
+Q14,0,0,4,0,0.0,0.0,False,Incorrect abstention
+Q15,2,2,2,1.0,1.0,1.0,True,Correct but repetitive
+Q16,1,1,1,1.0,1.0,1.0,True,Correct requested fact; additional inference

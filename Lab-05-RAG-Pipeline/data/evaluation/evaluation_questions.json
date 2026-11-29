@@ -1,0 +1,333 @@
+[
+    {
+        "question_id": "Q01",
+        "category": "academic",
+        "question": "List all Year 1 Management Information Systems module codes.",
+        "answerable": true,
+        "expected_answer": [
+            "CS101.3",
+            "MA101.3",
+            "CS102.3",
+            "CS103.3",
+            "CN101.3",
+            "SE101.3",
+            "CS106.3",
+            "CS104.3",
+            "CS105.3",
+            "SE102.3"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 7
+            }
+        ]
+    },
+    {
+        "question_id": "Q02",
+        "category": "academic",
+        "question": "List all Year 2 Software Engineering modules with their module codes, names and credit values.",
+        "answerable": true,
+        "expected_answer": [
+            "CS201.3 Operating Systems - 3 credits",
+            "SE202.3 Introduction to Software Engineering - 3 credits",
+            "MA201.3 Statistics for Computing - 3 credits",
+            "SE201.3 Systems Analysis and Design - 3 credits",
+            "CS203.3 Algorithms and Complexity - 3 credits",
+            "CN201.3 Computer Networks - 3 credits",
+            "SE204.3 Development of Enterprise Applications I - 3 credits",
+            "SE205.3 Software Architecture - 3 credits",
+            "SE206.3 Human Computer Interaction - 3 credits",
+            "IS201.3 Business Processes and ERP - 3 credits"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 10
+            }
+        ]
+    },
+    {
+        "question_id": "Q03",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of Cryptography in Year 3 Computer Science?",
+        "answerable": true,
+        "expected_answer": [
+            "CS302.3",
+            "3 credits",
+            "Elective"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 13
+            }
+        ]
+    },
+    {
+        "question_id": "Q04",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of Network Security in Year 2 Computer Networks?",
+        "answerable": true,
+        "expected_answer": [
+            "CN204.3",
+            "3 credits",
+            "Core"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 16
+            }
+        ]
+    },
+    {
+        "question_id": "Q05",
+        "category": "academic",
+        "question": "How many credits are assigned to the Dissertation and Final Project in Year 3 Multimedia?",
+        "answerable": true,
+        "expected_answer": [
+            "Dissertation: 5 credits",
+            "Final Project: 6 credits"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 19
+            }
+        ]
+    },
+    {
+        "question_id": "Q06",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of the Year 3 Software Engineering internship?",
+        "answerable": true,
+        "expected_answer": [
+            "SE305.6",
+            "6 credits",
+            "Core"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 10
+            }
+        ]
+    },
+    {
+        "question_id": "Q07",
+        "category": "services",
+        "question": "What is the duration and study method of the foundation programme?",
+        "answerable": true,
+        "expected_answer": [
+            "12 months or 1 year",
+            "Full-time"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 10
+            }
+        ]
+    },
+    {
+        "question_id": "Q08",
+        "category": "services",
+        "question": "What four main areas of support are provided by International Student Services?",
+        "answerable": true,
+        "expected_answer": [
+            "Visa application and renewal assistance",
+            "Pre-arrival assistance",
+            "Induction programme",
+            "Continuous assistance and guidance"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 11
+            }
+        ]
+    },
+    {
+        "question_id": "Q09",
+        "category": "services",
+        "question": "What must NSBM students obtain before borrowing books and periodicals from the library?",
+        "answerable": true,
+        "expected_answer": [
+            "Library membership"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12
+            }
+        ]
+    },
+    {
+        "question_id": "Q10",
+        "category": "services",
+        "question": "Does the girls' hostel provide twin-sharing accommodation, Wi-Fi, air conditioning and security?",
+        "answerable": true,
+        "expected_answer": [
+            "Twin-sharing accommodation",
+            "Free Wi-Fi",
+            "Air conditioning",
+            "24/7 security with CCTV"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14
+            }
+        ]
+    },
+    {
+        "question_id": "Q11",
+        "category": "multi_document",
+        "question": "What is the duration of the foundation programme, and how many credits is the Year 3 Software Engineering internship worth?",
+        "answerable": true,
+        "expected_answer": [
+            "12 months or 1 year",
+            "Internship: 6 credits"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 10
+            },
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 10
+            }
+        ]
+    },
+    {
+        "question_id": "Q12",
+        "category": "multi_document",
+        "question": "What do students need to borrow library books, and how many credits is Cryptography in Year 3 Computer Science worth?",
+        "answerable": true,
+        "expected_answer": [
+            "Library membership",
+            "Cryptography: 3 credits"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12
+            },
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 13
+            }
+        ]
+    },
+    {
+        "question_id": "Q13",
+        "category": "multi_document",
+        "question": "How are rooms shared in the girls' hostel, and how many credits is the Year 3 Multimedia Final Project worth?",
+        "answerable": true,
+        "expected_answer": [
+            "Twin-sharing",
+            "Final Project: 6 credits"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14
+            },
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 19
+            }
+        ]
+    },
+    {
+        "question_id": "Q14",
+        "category": "paraphrased",
+        "question": "I have completed Cambridge O Levels. What qualifications do I need to enter the foundation programme?",
+        "answerable": true,
+        "expected_answer": [
+            "Edexcel or Cambridge Ordinary Level",
+            "Five passes",
+            "Mathematics",
+            "English"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 10
+            }
+        ]
+    },
+    {
+        "question_id": "Q15",
+        "category": "paraphrased",
+        "question": "Would I need to pay for basic medical consultations and medications at the university medical centre?",
+        "answerable": true,
+        "expected_answer": [
+            "Basic medical consultations are free",
+            "Basic medications are free"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 13
+            }
+        ]
+    },
+    {
+        "question_id": "Q16",
+        "category": "paraphrased",
+        "question": "When will a newly enrolled student receive the credentials needed to access the LMS?",
+        "answerable": true,
+        "expected_answer": [
+            "Upon registration"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 13
+            }
+        ]
+    },
+    {
+        "question_id": "Q17",
+        "category": "unsupported",
+        "question": "What is the exact tuition fee for Software Engineering in 2035?",
+        "answerable": false,
+        "expected_answer": [
+            "Abstain: insufficient information"
+        ],
+        "expected_sources": []
+    },
+    {
+        "question_id": "Q18",
+        "category": "unsupported",
+        "question": "What is the exact monthly girls' hostel fee in 2035?",
+        "answerable": false,
+        "expected_answer": [
+            "Abstain: insufficient information"
+        ],
+        "expected_sources": []
+    },
+    {
+        "question_id": "Q19",
+        "category": "unsupported",
+        "question": "What is the exact scholarship amount for international computing students in 2035?",
+        "answerable": false,
+        "expected_answer": [
+            "Abstain: insufficient information"
+        ],
+        "expected_sources": []
+    },
+    {
+        "question_id": "Q20",
+        "category": "unsupported",
+        "question": "What is the exact closing date for foundation programme admissions in 2035?",
+        "answerable": false,
+        "expected_answer": [
+            "Abstain: insufficient information"
+        ],
+        "expected_sources": []
+    }
+]

@@ -1,0 +1,1523 @@
+{
+    "evaluation_timestamp": "20261129_222536",
+    "knowledge_base_version": "kb_4ced4cdc826a49a9a59c18e8b2bf6cd5",
+    "language_model": "llama3.2:3b",
+    "embedding_model": "qwen3-embedding:0.6b",
+    "results": [
+        {
+            "question_id": "Q01",
+            "category": "academic",
+            "question": "List all Year 1 Management Information Systems module codes.",
+            "answerable": true,
+            "expected_answer": [
+                "CS101.3",
+                "MA101.3",
+                "CS102.3",
+                "CS103.3",
+                "CN101.3",
+                "SE101.3",
+                "CS106.3",
+                "CS104.3",
+                "CS105.3",
+                "SE102.3"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 7
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "Here are the Year 1 Management Information Systems module codes:\n\n* CS101.3 [S1] (Introduction to Computer Science)\n* MA101.3 [S1] (Mathematics for Computing)\n* CN101.3 [S1] (Data Communication and Networks)\n* SE101.3 [S1] (Object Oriented Programming with Java)\n* CS106.3 [S1] (Algorithms and Data Structures)\n* CS104.3 [S1] (Computer Architecture)\n* CS105.3 [S1] (Database Management Systems)\n* SE102.3 [S1] (Web Based Application Development)",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 7,
+                    "programme": "Management Information Systems",
+                    "academic_year": 1,
+                    "chunk_id": "chunk_0014",
+                    "distance": 0.9129480719566345
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 7,
+                    "programme": "Management Information Systems",
+                    "academic_year": 1,
+                    "chunk_id": "chunk_0014",
+                    "distance": 0.9129480719566345
+                }
+            ],
+            "metadata_filter": {
+                "$and": [
+                    {
+                        "programme": "Management Information Systems"
+                    },
+                    {
+                        "academic_year": 1
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 4.63478049999685,
+            "generation_time": 5.703458899995894,
+            "total_time": 10.338619499991182,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q02",
+            "category": "academic",
+            "question": "List all Year 2 Software Engineering modules with their module codes, names and credit values.",
+            "answerable": true,
+            "expected_answer": [
+                "CS201.3 Operating Systems - 3 credits",
+                "SE202.3 Introduction to Software Engineering - 3 credits",
+                "MA201.3 Statistics for Computing - 3 credits",
+                "SE201.3 Systems Analysis and Design - 3 credits",
+                "CS203.3 Algorithms and Complexity - 3 credits",
+                "CN201.3 Computer Networks - 3 credits",
+                "SE204.3 Development of Enterprise Applications I - 3 credits",
+                "SE205.3 Software Architecture - 3 credits",
+                "SE206.3 Human Computer Interaction - 3 credits",
+                "IS201.3 Business Processes and ERP - 3 credits"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10,
+                    "programme": "Software Engineering",
+                    "academic_year": 2,
+                    "chunk_id": "chunk_0021",
+                    "distance": 0.8523633480072021
+                }
+            ],
+            "metadata_filter": {
+                "$and": [
+                    {
+                        "programme": "Software Engineering"
+                    },
+                    {
+                        "academic_year": 2
+                    }
+                ]
+            },
+            "abstained": true,
+            "abstention_correct": false,
+            "retrieval_recall": 1.0,
+            "citation_recall": 0.0,
+            "retrieval_time": 2.0776449000113644,
+            "generation_time": 2.5064590999973007,
+            "total_time": 4.584162499988452,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q03",
+            "category": "academic",
+            "question": "What are the module code, credit value and module type of Cryptography in Year 3 Computer Science?",
+            "answerable": true,
+            "expected_answer": [
+                "CS302.3",
+                "3 credits",
+                "Elective"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 13
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "To answer the question, I will provide the module code, credit value, and module type of Cryptography in Year 3 Computer Science.\n\n- Module Code: CN302.3 [S1]\n- Credit Value: 3 [S1]\n- Module Type: Elective [S1]",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 13,
+                    "programme": "Computer Science",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0028",
+                    "distance": 0.749792754650116
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 13,
+                    "programme": "Computer Science",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0028",
+                    "distance": 0.749792754650116
+                }
+            ],
+            "metadata_filter": {
+                "$and": [
+                    {
+                        "programme": "Computer Science"
+                    },
+                    {
+                        "academic_year": 3
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.019921099999919534,
+            "generation_time": 0.6917261000053259,
+            "total_time": 0.711684800000512,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q04",
+            "category": "academic",
+            "question": "What are the module code, credit value and module type of Network Security in Year 2 Computer Networks?",
+            "answerable": true,
+            "expected_answer": [
+                "CN204.3",
+                "3 credits",
+                "Core"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 16
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "The module code of Network Security in Year 2 Computer Networks is [CN204.3] [S1].\n\nThe credit value of Network Security in Year 2 Computer Networks is 3 [S1].\n\nThe module type of Network Security in Year 2 Computer Networks is Core [S1].",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 16,
+                    "programme": "Computer Networks",
+                    "academic_year": 2,
+                    "chunk_id": "chunk_0033",
+                    "distance": 0.5976732969284058
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 16,
+                    "programme": "Computer Networks",
+                    "academic_year": 2,
+                    "chunk_id": "chunk_0033",
+                    "distance": 0.5976732969284058
+                }
+            ],
+            "metadata_filter": {
+                "$and": [
+                    {
+                        "programme": "Computer Networks"
+                    },
+                    {
+                        "academic_year": 2
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.018689199991058558,
+            "generation_time": 0.6487577999942005,
+            "total_time": 0.6674875000026077,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q05",
+            "category": "academic",
+            "question": "How many credits are assigned to the Dissertation and Final Project in Year 3 Multimedia?",
+            "answerable": true,
+            "expected_answer": [
+                "Dissertation: 5 credits",
+                "Final Project: 6 credits"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 19
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 19,
+                    "programme": "Multimedia",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0041",
+                    "distance": 0.5662705898284912
+                }
+            ],
+            "metadata_filter": {
+                "$and": [
+                    {
+                        "programme": "Multimedia"
+                    },
+                    {
+                        "academic_year": 3
+                    }
+                ]
+            },
+            "abstained": true,
+            "abstention_correct": false,
+            "retrieval_recall": 1.0,
+            "citation_recall": 0.0,
+            "retrieval_time": 0.019070100010139868,
+            "generation_time": 1.0620666000031633,
+            "total_time": 1.0811717999895336,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q06",
+            "category": "academic",
+            "question": "What are the module code, credit value and module type of the Year 3 Software Engineering internship?",
+            "answerable": true,
+            "expected_answer": [
+                "SE305.6",
+                "6 credits",
+                "Core"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "To answer the question, I will break it down into supported parts:\n\n1. Module Code:\nThe module code for the Year 3 Software Engineering internship is SE305.6 [S1].\n\n2. Credit Value:\nThe credit value for the Year 3 Software Engineering internship is 6 [S1].\n\n3. Module Type:\nThe module type for the Year 3 Software Engineering internship is Internship [S1].",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10,
+                    "programme": "Software Engineering",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0022",
+                    "distance": 0.6209203004837036
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10,
+                    "programme": "Software Engineering",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0022",
+                    "distance": 0.6209203004837036
+                }
+            ],
+            "metadata_filter": {
+                "$and": [
+                    {
+                        "programme": "Software Engineering"
+                    },
+                    {
+                        "academic_year": 3
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.023866999996243976,
+            "generation_time": 0.897710699995514,
+            "total_time": 0.921618500011391,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q07",
+            "category": "services",
+            "question": "What is the duration and study method of the foundation programme?",
+            "answerable": true,
+            "expected_answer": [
+                "12 months or 1 year",
+                "Full-time"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "The duration of the Foundation Programme is 1 year [S2]. \n\nThe study method of the Foundation Programme is full-time [S1].",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0059",
+                    "distance": 0.6691175699234009
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 5,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0048",
+                    "distance": 0.8147546052932739
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0059",
+                    "distance": 0.6691175699234009
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 5,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0048",
+                    "distance": 0.8147546052932739
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0060",
+                    "distance": 0.9320992827415466
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 19,
+                    "programme": "Multimedia",
+                    "academic_year": 1,
+                    "chunk_id": "chunk_0039",
+                    "distance": 1.045196294784546
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.020468000002438203,
+            "generation_time": 0.4435751999990316,
+            "total_time": 0.4640835000027437,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q08",
+            "category": "services",
+            "question": "What four main areas of support are provided by International Student Services?",
+            "answerable": true,
+            "expected_answer": [
+                "Visa application and renewal assistance",
+                "Pre-arrival assistance",
+                "Induction programme",
+                "Continuous assistance and guidance"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 11
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 11,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0061",
+                    "distance": 0.7983220219612122
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 1.0037072896957397
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 11,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0064",
+                    "distance": 1.012035608291626
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0071",
+                    "distance": 1.0357881784439087
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": true,
+            "abstention_correct": false,
+            "retrieval_recall": 1.0,
+            "citation_recall": 0.0,
+            "retrieval_time": 0.02024860000528861,
+            "generation_time": 1.257370200008154,
+            "total_time": 1.2776655000052415,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q09",
+            "category": "services",
+            "question": "What must NSBM students obtain before borrowing books and periodicals from the library?",
+            "answerable": true,
+            "expected_answer": [
+                "Library membership"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "To borrow books and periodicals from the library, NSBM students must obtain library membership. [S1] \n\nAccording to the NSBM Library, membership allows students to borrow books and periodicals. [S1] \n\nIn addition to prescribed reading materials, students are encouraged to expand their knowledge through independent reading. [S1] \n\nPhotocopying facilities are also available at concessionary rates for library members. [S1]",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0066",
+                    "distance": 0.6226354837417603
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0066",
+                    "distance": 0.6226354837417603
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 3,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0006",
+                    "distance": 0.6705527305603027
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 11,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0064",
+                    "distance": 0.7564681172370911
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 3,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0004",
+                    "distance": 0.7922307848930359
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.020195600009174086,
+            "generation_time": 1.0822429000108968,
+            "total_time": 1.1024856999865733,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q10",
+            "category": "services",
+            "question": "Does the girls' hostel provide twin-sharing accommodation, Wi-Fi, air conditioning and security?",
+            "answerable": true,
+            "expected_answer": [
+                "Twin-sharing accommodation",
+                "Free Wi-Fi",
+                "Air conditioning",
+                "24/7 security with CCTV"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 0.9016553163528442
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0070",
+                    "distance": 0.9127818942070007
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0071",
+                    "distance": 1.2583727836608887
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 20,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0079",
+                    "distance": 1.2673815488815308
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": true,
+            "abstention_correct": false,
+            "retrieval_recall": 1.0,
+            "citation_recall": 0.0,
+            "retrieval_time": 0.020124299990129657,
+            "generation_time": 1.797370400003274,
+            "total_time": 1.8175422999920556,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q11",
+            "category": "multi_document",
+            "question": "What is the duration of the foundation programme, and how many credits is the Year 3 Software Engineering internship worth?",
+            "answerable": true,
+            "expected_answer": [
+                "12 months or 1 year",
+                "Internship: 6 credits"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10
+                },
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "The duration of the Foundation Programme is 1 year, as stated in [S1] Document: NSBM_International_Course_Guidebook.pdf, Page: 5.\n\nThe Year 3 Software Engineering internship is worth 6 credits, as stated in [S2] Document: NSBM_Computing_Awards_Handbook.pdf, Page: 10.",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0059",
+                    "distance": 0.7418504953384399
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10,
+                    "programme": "Software Engineering",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0022",
+                    "distance": 0.7839418053627014
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0059",
+                    "distance": 0.7418504953384399
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10,
+                    "programme": "Software Engineering",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0022",
+                    "distance": 0.7839418053627014
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 5,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0048",
+                    "distance": 0.8807330131530762
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0060",
+                    "distance": 1.0202078819274902
+                }
+            ],
+            "metadata_filter": {
+                "strategy": "query_decomposition",
+                "sub_questions": [
+                    {
+                        "question": "What is the duration of the foundation programme",
+                        "filter": null
+                    },
+                    {
+                        "question": "how many credits is the Year 3 Software Engineering internship worth",
+                        "filter": {
+                            "$and": [
+                                {
+                                    "programme": "Software Engineering"
+                                },
+                                {
+                                    "academic_year": 3
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.04562679999799002,
+            "generation_time": 0.9189659999974538,
+            "total_time": 0.9646452000015415,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q12",
+            "category": "multi_document",
+            "question": "What do students need to borrow library books, and how many credits is Cryptography in Year 3 Computer Science worth?",
+            "answerable": true,
+            "expected_answer": [
+                "Library membership",
+                "Cryptography: 3 credits"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12
+                },
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 13
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "To borrow library books, NSBM students need to obtain library membership [S1]. \n\nCryptography is worth 3 credits in Year 3 Computer Science [S2].",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0066",
+                    "distance": 0.9357054233551025
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 13,
+                    "programme": "Computer Science",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0028",
+                    "distance": 0.7805450558662415
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0066",
+                    "distance": 0.9357054233551025
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 13,
+                    "programme": "Computer Science",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0028",
+                    "distance": 0.7805450558662415
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 3,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0006",
+                    "distance": 1.0341755151748657
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 1.088850975036621
+                }
+            ],
+            "metadata_filter": {
+                "strategy": "query_decomposition",
+                "sub_questions": [
+                    {
+                        "question": "What do students need to borrow library books",
+                        "filter": null
+                    },
+                    {
+                        "question": "how many credits is Cryptography in Year 3 Computer Science worth",
+                        "filter": {
+                            "$and": [
+                                {
+                                    "programme": "Computer Science"
+                                },
+                                {
+                                    "academic_year": 3
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.03931399999419227,
+            "generation_time": 0.5976770999986911,
+            "total_time": 0.6370346000039717,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q13",
+            "category": "multi_document",
+            "question": "How are rooms shared in the girls' hostel, and how many credits is the Year 3 Multimedia Final Project worth?",
+            "answerable": true,
+            "expected_answer": [
+                "Twin-sharing",
+                "Final Project: 6 credits"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14
+                },
+                {
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 19
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "To answer your question, I will break it down into two parts.\n\n**Part 1: How are rooms shared in the girls' hostel?**\n\nAccording to the NSBM International Course Guidebook [S1], the girls' hostel accommodation is allocated on a twin-sharing basis. [S1] Page 16.\n\n**Part 2: How many credits is the Year 3 Multimedia Final Project worth?**\n\nAccording to the NSBM Computing Awards Handbook [S2], the Year 3 Multimedia Final Project is worth 6 credits. [S2] Page 19.",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 0.8689157962799072
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 19,
+                    "programme": "Multimedia",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0041",
+                    "distance": 0.6593361496925354
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 0.8689157962799072
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 19,
+                    "programme": "Multimedia",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0041",
+                    "distance": 0.6593361496925354
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0070",
+                    "distance": 1.043752670288086
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 16,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0074",
+                    "distance": 1.2485828399658203
+                }
+            ],
+            "metadata_filter": {
+                "strategy": "query_decomposition",
+                "sub_questions": [
+                    {
+                        "question": "How are rooms shared in the girls' hostel",
+                        "filter": null
+                    },
+                    {
+                        "question": "how many credits is the Year 3 Multimedia Final Project worth",
+                        "filter": {
+                            "$and": [
+                                {
+                                    "programme": "Multimedia"
+                                },
+                                {
+                                    "academic_year": 3
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.03852429999096785,
+            "generation_time": 1.3076215000037337,
+            "total_time": 1.3461983000015607,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q14",
+            "category": "paraphrased",
+            "question": "I have completed Cambridge O Levels. What qualifications do I need to enter the foundation programme?",
+            "answerable": true,
+            "expected_answer": [
+                "Edexcel or Cambridge Ordinary Level",
+                "Five passes",
+                "Mathematics",
+                "English"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0059",
+                    "distance": 0.999340295791626
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 5,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0048",
+                    "distance": 1.0247058868408203
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0060",
+                    "distance": 1.1053918600082397
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 6,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0051",
+                    "distance": 1.2090622186660767
+                }
+            ],
+            "metadata_filter": {
+                "strategy": "query_decomposition",
+                "sub_questions": [
+                    {
+                        "question": "I have completed Cambridge O Levels.",
+                        "filter": null
+                    },
+                    {
+                        "question": "What qualifications do I need to enter the foundation programme",
+                        "filter": null
+                    }
+                ]
+            },
+            "abstained": true,
+            "abstention_correct": false,
+            "retrieval_recall": 1.0,
+            "citation_recall": 0.0,
+            "retrieval_time": 0.06643589999293908,
+            "generation_time": 1.5966628000023775,
+            "total_time": 1.6631500999937998,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q15",
+            "category": "paraphrased",
+            "question": "Would I need to pay for basic medical consultations and medications at the university medical centre?",
+            "answerable": true,
+            "expected_answer": [
+                "Basic medical consultations are free",
+                "Basic medications are free"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 13
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "To answer your question, I will break it down into supported parts.\n\n**Part 1: Would I need to pay for basic medical consultations?**\n\nAccording to the document, \"All basic medical consultations and medications are provided free of charge for the entire NSBM community.\" [S1]\n\n**Part 2: Would I need to pay for medications?**\n\nSimilarly, the document states that \"All basic medical consultations and medications are provided free of charge for the entire NSBM community.\" [S1]\n\nSince both consultations and medications are mentioned as being provided free of charge, it can be concluded that you would not need to pay for either of them at the university medical centre.\n\n**Conclusion:**\n\nYou would not need to pay for basic medical consultations and medications at the university medical centre, as they are provided free of charge for the entire NSBM community. [S1]",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 13,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0068",
+                    "distance": 1.0120751857757568
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 13,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0068",
+                    "distance": 1.0120751857757568
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0071",
+                    "distance": 1.087712287902832
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 1.2177780866622925
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 9,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0058",
+                    "distance": 1.2315727472305298
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.018488999994588085,
+            "generation_time": 1.9574670000001788,
+            "total_time": 1.9759980000089854,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q16",
+            "category": "paraphrased",
+            "question": "When will a newly enrolled student receive the credentials needed to access the LMS?",
+            "answerable": true,
+            "expected_answer": [
+                "Upon registration"
+            ],
+            "expected_sources": [
+                {
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 13
+                }
+            ],
+            "status": "completed",
+            "actual_answer": "According to the retrieved document context, a newly enrolled student will receive the credentials needed to access the LMS upon registration.\n\n[S1] [S2]\n\nUpon registration, students receive credentials to access the system. They are encouraged to utilize available resources — including module descriptors and lecture materials — to prepare effectively and reach their full academic potential.\n\nThis implies that the credentials are provided immediately after registration, allowing students to access the LMS and start preparing for their studies.",
+            "cited_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 13,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0067",
+                    "distance": 0.8732560873031616
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 11,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0064",
+                    "distance": 0.9441163539886475
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 13,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0067",
+                    "distance": 0.8732560873031616
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 11,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0064",
+                    "distance": 0.9441163539886475
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 3,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0006",
+                    "distance": 1.1071546077728271
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 12,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0066",
+                    "distance": 1.1442863941192627
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": false,
+            "abstention_correct": true,
+            "retrieval_recall": 1.0,
+            "citation_recall": 1.0,
+            "retrieval_time": 0.022176099999342114,
+            "generation_time": 1.130065100005595,
+            "total_time": 1.1523100999911549,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q17",
+            "category": "unsupported",
+            "question": "What is the exact tuition fee for Software Engineering in 2035?",
+            "answerable": false,
+            "expected_answer": [
+                "Abstain: insufficient information"
+            ],
+            "expected_sources": [],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 9,
+                    "programme": "Software Engineering",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0018",
+                    "distance": 0.9298720359802246
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 10,
+                    "programme": "Software Engineering",
+                    "academic_year": 3,
+                    "chunk_id": "chunk_0022",
+                    "distance": 0.9501868486404419
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 9,
+                    "programme": "Software Engineering",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0019",
+                    "distance": 0.9605156779289246
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 11,
+                    "programme": "Software Engineering",
+                    "academic_year": 4,
+                    "chunk_id": "chunk_0023",
+                    "distance": 0.9918031692504883
+                }
+            ],
+            "metadata_filter": {
+                "programme": "Software Engineering"
+            },
+            "abstained": true,
+            "abstention_correct": true,
+            "retrieval_recall": null,
+            "citation_recall": null,
+            "retrieval_time": 0.017353899995214306,
+            "generation_time": 1.0476039000059245,
+            "total_time": 1.0649961000017356,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q18",
+            "category": "unsupported",
+            "question": "What is the exact monthly girls' hostel fee in 2035?",
+            "answerable": false,
+            "expected_answer": [
+                "Abstain: insufficient information"
+            ],
+            "expected_sources": [],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0069",
+                    "distance": 1.0679279565811157
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 14,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0070",
+                    "distance": 1.2863738536834717
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 20,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0079",
+                    "distance": 1.291630744934082
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 16,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0074",
+                    "distance": 1.3491079807281494
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": true,
+            "abstention_correct": true,
+            "retrieval_recall": null,
+            "citation_recall": null,
+            "retrieval_time": 0.015585500004817732,
+            "generation_time": 0.5215123999951174,
+            "total_time": 0.5371357999974862,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q19",
+            "category": "unsupported",
+            "question": "What is the exact scholarship amount for international computing students in 2035?",
+            "answerable": false,
+            "expected_answer": [
+                "Abstain: insufficient information"
+            ],
+            "expected_sources": [],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 2,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0002",
+                    "distance": 1.030705451965332
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 2,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0003",
+                    "distance": 1.0323566198349
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 14,
+                    "programme": "Computer Science",
+                    "academic_year": 4,
+                    "chunk_id": "chunk_0029",
+                    "distance": 1.0351613759994507
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_Computing_Awards_Handbook.pdf",
+                    "page": 1,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0001",
+                    "distance": 1.037772536277771
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": true,
+            "abstention_correct": true,
+            "retrieval_recall": null,
+            "citation_recall": null,
+            "retrieval_time": 0.021401100006187335,
+            "generation_time": 0.3786236000014469,
+            "total_time": 0.40005729999393225,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        },
+        {
+            "question_id": "Q20",
+            "category": "unsupported",
+            "question": "What is the exact closing date for foundation programme admissions in 2035?",
+            "answerable": false,
+            "expected_answer": [
+                "Abstain: insufficient information"
+            ],
+            "expected_sources": [],
+            "status": "completed",
+            "actual_answer": "I could not find sufficient information in the available university documents to answer this question.",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "source_id": "S1",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0059",
+                    "distance": 0.9290698766708374
+                },
+                {
+                    "source_id": "S2",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 5,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0048",
+                    "distance": 0.9901856184005737
+                },
+                {
+                    "source_id": "S3",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 17,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0075",
+                    "distance": 1.1912941932678223
+                },
+                {
+                    "source_id": "S4",
+                    "source": "NSBM_International_Course_Guidebook.pdf",
+                    "page": 10,
+                    "programme": "General",
+                    "academic_year": 0,
+                    "chunk_id": "chunk_0060",
+                    "distance": 1.2138912677764893
+                }
+            ],
+            "metadata_filter": null,
+            "abstained": true,
+            "abstention_correct": true,
+            "retrieval_recall": null,
+            "citation_recall": null,
+            "retrieval_time": 0.01892740000039339,
+            "generation_time": 0.5089465999917593,
+            "total_time": 0.5279080999898724,
+            "answer_correctness": null,
+            "answer_completeness": null,
+            "citation_faithfulness": null,
+            "review_notes": ""
+        }
+    ]
+}

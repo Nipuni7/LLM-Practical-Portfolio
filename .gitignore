@@ -33,3 +33,20 @@ Thumbs.db
 .venv-lab04/
 /Lab-04-Fine-Tune/models/checkpoints/
 /Lab-04-Fine-Tune/models/experiment_02/checkpoints/
+
+# Lab 05 RAG virtual environment
+/Lab-05-RAG-Pipeline/rag_env/
+
+# Lab 05 source PDF documents
+/Lab-05-RAG-Pipeline/data/documents/*.pdf
+/Lab-05-RAG-Pipeline/data/vector_store/
+/Lab-05-RAG-Pipeline/**/__pycache__/
+/Lab-05-RAG-Pipeline/.env
+
+# Lab 05 versioned knowledge base
+/Lab-05-RAG-Pipeline/data/knowledge_base_versions/
+/Lab-05-RAG-Pipeline/data/active_index.json
+/Lab-05-RAG-Pipeline/data/active_index.json.tmp
+/Lab-05-RAG-Pipeline/data/knowledge_base.lock
+
+/Lab-05-RAG-Pipeline/results/logs/

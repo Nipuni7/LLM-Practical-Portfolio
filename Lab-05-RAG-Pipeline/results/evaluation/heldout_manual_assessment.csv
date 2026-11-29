@@ -1,0 +1,7 @@
+﻿question_id,correct_fields,supplied_fields,expected_fields,correctness,completeness,correct_fact_coverage,all_requested_facts_correct,review_notes
+H01,3,3,3,1.0,1.0,1.0,True,All requested facts are correct. Module type includes unnecessary wording.
+H02,3,3,3,1.0,1.0,1.0,True,"Module code, credits and elective status are correct."
+H03,1,1,1,1.0,1.0,1.0,True,Correct building and supporting source page.
+H04,1,1,1,1.0,1.0,1.0,True,Correct number of swimming pool lanes. Additional source content is unnecessarily repeated.
+H05,2,2,2,1.0,1.0,1.0,True,"Both requested facts are correct. Internship duration is supported by handbook page 18, but the response cites page 19."
+H06,3,3,3,1.0,1.0,1.0,True,"Correct credit value, core status and supermarket. Both expected source pages are cited."

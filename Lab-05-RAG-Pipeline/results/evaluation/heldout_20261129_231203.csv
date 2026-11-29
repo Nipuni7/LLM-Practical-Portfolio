@@ -1,0 +1,54 @@
+﻿question_id,category,question,answerable,expected_answer,answer,abstained,abstention_correct,retrieval_page_recall,citation_page_recall,retrieval_time,generation_time,total_time,manual_correct_fields,manual_supplied_fields,manual_review_notes,error
+H01,academic,"What are the module code, credit value and module type of the Year 4 MIS Special Award Project?",True,"['IS405.6', '6 credits', 'Core']","Here are the answers to the supported parts of the question:
+
+1. What is the module code of the Year 4 MIS Special Award Project?
+
+The module code of the Year 4 MIS Special Award Project is IS405.6 [S1].
+
+2. What is the credit value of the Year 4 MIS Special Award Project?
+
+The credit value of the Year 4 MIS Special Award Project is 6 [S1].
+
+3. What is the module type of the Year 4 MIS Special Award Project?
+
+The module type of the Year 4 MIS Special Award Project is Core and Special Award Project [S1].",False,True,1.0,1.0,2.1040291999961482,3.7917588999989675,5.896087499990244,,,,
+H02,academic,"What are the module code, credit value and module type of Artificial Intelligence in Year 4 Software Engineering?",True,"['CS403.3', '3 credits', 'Elective']","Here are the answers to the supported parts of the question:
+
+1. What is the module code of Artificial Intelligence in Year 4 Software Engineering?
+
+The module code of Artificial Intelligence is CS403.3. [S1]
+
+2. What is the credit value of Artificial Intelligence in Year 4 Software Engineering?
+
+The credit value of Artificial Intelligence is 3. [S1]
+
+3. What is the module type of Artificial Intelligence in Year 4 Software Engineering?
+
+The module type of Artificial Intelligence is Elective. [S1]",False,True,1.0,1.0,0.017667000007349998,1.1075729000003776,1.1252830000012182,,,,
+H03,student_services,In which campus building are banking services available?,True,['Auditorium Building'],"Banking services are available in the Auditorium Building [S2].
+
+This information is provided in the document: NSBM_International_Course_Guidebook.pdf, Page: 14.",False,True,1.0,1.0,0.038739600000553764,0.5123518000036711,0.5511374000052456,,,,
+H04,student_services,How many lanes does the university swimming pool have?,True,['Six lanes'],"The university swimming pool has six lanes.
+
+[S4]
+Document: NSBM_International_Course_Guidebook.pdf
+Page: 13
+Programme: General
+
+The NSBM recreational complex includes a six-lane swimming pool, a multipurpose indoor sports building, and a gymnasium. Facilities also feature an exercise hall, observation deck, pavilion, and tiered seating for approximately 600 spectators.
+
+Note: The provided source identifier [S4] corresponds to the relevant page in the document.",False,True,1.0,1.0,0.01947440000367351,1.1788051999901654,1.1983298999984981,,,,
+H05,multi_document,"How long is the mandatory Multimedia internship, and where is the Student Center located?",True,"['90 days', 'Building B1']","The mandatory Multimedia internship is 90 days long [S3].
+
+The Student Center is located in Building B1 [S2].",False,True,1.0,0.5,0.03838880000694189,0.3415266999945743,0.37996180000482127,,,,
+H06,multi_document,"How many credits is Enterprise Networks in Year 4 Management Information Systems worth, and is it a core module? Where can students buy groceries on campus?",True,"['3 credits', 'Core', 'Cargills supermarket']","Here are the supported answers to the question:
+
+**How many credits is Enterprise Networks in Year 4 Management Information Systems worth, and is it a core module?**
+
+Enterprise Networks in Year 4 Management Information Systems is worth 3 credits. [S1] According to the document, ""Module Code Module Name Credit Type Value"" lists ""CN402.3 Enterprise Networks 3 Core"" as a core module.
+
+**Where can students buy groceries on campus?**
+
+Students can buy groceries on campus at the Cargills supermarket, which is located on campus and offers daily essentials, groceries, and fresh produce. [S2]",False,True,1.0,1.0,0.041993999999249354,1.451831400001538,1.4938660000043456,,,,
+H07,unsupported,What is the exact maximum number of library books a student can borrow at once?,False,[],I could not find sufficient information in the available university documents to answer this question.,True,True,,,0.01962830001139082,1.1112238999921829,1.1309023999929195,,,,
+H08,unsupported,What is the exact daily opening time of the university gymnasium?,False,[],I could not find sufficient information in the available university documents to answer this question.,True,True,,,0.018890099992859177,0.40602120000403374,0.4249450000061188,,,,

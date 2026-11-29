@@ -1,0 +1,123 @@
+[
+    {
+        "question_id": "H01",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of the Year 4 MIS Special Award Project?",
+        "answerable": true,
+        "expected_answer": [
+            "IS405.6",
+            "6 credits",
+            "Core"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8
+            }
+        ]
+    },
+    {
+        "question_id": "H02",
+        "category": "academic",
+        "question": "What are the module code, credit value and module type of Artificial Intelligence in Year 4 Software Engineering?",
+        "answerable": true,
+        "expected_answer": [
+            "CS403.3",
+            "3 credits",
+            "Elective"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 11
+            }
+        ]
+    },
+    {
+        "question_id": "H03",
+        "category": "student_services",
+        "question": "In which campus building are banking services available?",
+        "answerable": true,
+        "expected_answer": [
+            "Auditorium Building"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14
+            }
+        ]
+    },
+    {
+        "question_id": "H04",
+        "category": "student_services",
+        "question": "How many lanes does the university swimming pool have?",
+        "answerable": true,
+        "expected_answer": [
+            "Six lanes"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 13
+            }
+        ]
+    },
+    {
+        "question_id": "H05",
+        "category": "multi_document",
+        "question": "How long is the mandatory Multimedia internship, and where is the Student Center located?",
+        "answerable": true,
+        "expected_answer": [
+            "90 days",
+            "Building B1"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 18
+            },
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 12
+            }
+        ]
+    },
+    {
+        "question_id": "H06",
+        "category": "multi_document",
+        "question": "How many credits is Enterprise Networks in Year 4 Management Information Systems worth, and is it a core module? Where can students buy groceries on campus?",
+        "answerable": true,
+        "expected_answer": [
+            "3 credits",
+            "Core",
+            "Cargills supermarket"
+        ],
+        "expected_sources": [
+            {
+                "source": "NSBM_Computing_Awards_Handbook.pdf",
+                "page": 8
+            },
+            {
+                "source": "NSBM_International_Course_Guidebook.pdf",
+                "page": 14
+            }
+        ]
+    },
+    {
+        "question_id": "H07",
+        "category": "unsupported",
+        "question": "What is the exact maximum number of library books a student can borrow at once?",
+        "answerable": false,
+        "expected_answer": [],
+        "expected_sources": []
+    },
+    {
+        "question_id": "H08",
+        "category": "unsupported",
+        "question": "What is the exact daily opening time of the university gymnasium?",
+        "answerable": false,
+        "expected_answer": [],
+        "expected_sources": []
+    }
+]

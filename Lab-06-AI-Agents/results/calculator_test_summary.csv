@@ -1,0 +1,15 @@
+﻿Test_ID,Test_Type,Input,Expected_Result,Actual_Result,Status,Evidence
+CAL-01,Interactive,25*4,100,100,PASS,calculator_interactive_test.txt
+CAL-02,Interactive,25+17,42,42,PASS,calculator_interactive_test.txt
+CAL-03,Interactive,85-37,48,48,PASS,calculator_interactive_test.txt
+CAL-04,Interactive,144/12,12,12,PASS,calculator_interactive_test.txt
+CAL-05,Interactive,5.5*2,11,11,PASS,calculator_interactive_test.txt
+CAL-06,Interactive,10-25,-15,-15,PASS,calculator_interactive_test.txt
+CAL-07,Edge Case,10/0,Reject division by zero,Rejected,PASS,calculator_edge_case_test.txt
+CAL-08,Edge Case,2+3*4,Reject unsupported expression,Rejected,PASS,calculator_edge_case_test.txt
+REG-01,Regression,10/0,Reject division by zero,Rejected,PASS,calculator_regression_final.txt
+REG-02,Regression,10/0.0,Reject decimal zero division,Rejected,PASS,calculator_regression_final.txt
+REG-03,Regression,2+3*4,Reject unsupported expression,Rejected,PASS,calculator_regression_final.txt
+REG-04,Regression,abc,Reject invalid text,Rejected,PASS,calculator_regression_final.txt
+REG-05,Regression,Empty input,Reject empty input,Rejected,PASS,calculator_regression_final.txt
+REG-06,Regression,25*4,100,100,PASS,calculator_regression_final.txt

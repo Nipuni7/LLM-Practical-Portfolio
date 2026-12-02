@@ -1,0 +1,9 @@
+﻿Test_ID,Scenario,Initial_Status,Final_Status,Elapsed_Seconds,Assessment_Notes
+R01,Memory storage,PASS,PASS,0.013,Explicit name statement stored in isolated SQLite memory
+R02,Memory recall,PASS,PASS,0.014,Correct name retrieved from recorded user evidence
+R03,Calculator,PASS,PASS,10.174,Calculator tool returned 25 multiplied by 4 equals 100
+R04,Calculation recall,FAIL,PASS,0.010,Previous calculation request retrieved without recalculation
+R05,Unknown personal information,PASS,PASS,1.324,Unknown favourite colour acknowledged without fabrication
+R06,Invalid calculation,PASS,PASS,0.834,Division by zero safely rejected
+R07,Academic grounding,FAIL,PASS,0.000,Unsupported Data Science curriculum request safely declined
+R08,Student clubs RAG,PASS,PASS,6.696,Club information supported by retrieved page 15 with additional contextual citations

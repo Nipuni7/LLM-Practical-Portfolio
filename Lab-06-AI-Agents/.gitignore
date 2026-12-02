@@ -1,0 +1,73 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+client_secret*.json
+secrets/
+
+# Local memory and databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Private RAG and student data
+data/knowledge_base/
+data/processed/
+data/vector_store/
+data/private/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private workflow configurations
+workflows/private/
+
+# Generated files created by AI tools
+data/generated/
+
+# Google OAuth credentials and tokens
+config/private/
+data/auth/
+agent_env/
+data/memory/
+credentials*.json
+token*.json
+*.sqlite-wal
+*.sqlite-shm

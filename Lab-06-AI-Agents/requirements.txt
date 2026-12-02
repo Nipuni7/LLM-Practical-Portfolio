@@ -1,0 +1,27 @@
+# PUSL3205 - Laboratory 06
+# Cognivex AI - Runtime Dependencies
+# Python 3.11.9
+
+# LLM and agent framework
+langchain==1.5.0
+langchain-core==1.8.0
+langchain-ollama==1.1.0
+ollama==0.6.3
+
+# Windows desktop automation
+PyAutoGUI==0.9.54
+PyGetWindow==0.0.9
+
+# Retrieval-Augmented Generation
+langchain-chroma==1.1.0
+chromadb==1.5.9
+
+# Google Workspace integration
+google-api-python-client==2.202.0
+google-auth==2.62.2
+google-auth-oauthlib==1.5.0
+google-auth-httplib2==0.4.4
+
+# Configuration and timezone support
+python-dotenv==1.2.4
+tzdata==2026.6

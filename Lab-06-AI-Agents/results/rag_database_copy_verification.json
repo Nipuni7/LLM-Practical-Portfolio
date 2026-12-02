@@ -1,0 +1,10 @@
+﻿{
+    "knowledge_base_version":  "kb_4ced4cdc826a49a9a59c18e8b2bf6cd5",
+    "expected_records":  81,
+    "original_files":  5,
+    "copied_files":  5,
+    "copy_hash_mismatches":  0,
+    "original_file_changes":  0,
+    "test_copy_name":  "rag_verified_03623764f7da44d183ecadbdabbb0c76",
+    "verification":  "PASS"
+}

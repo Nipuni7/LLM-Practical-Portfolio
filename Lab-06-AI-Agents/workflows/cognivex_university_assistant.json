@@ -1,0 +1,196 @@
+{
+  "name": "Cognivex AI - University Assistant Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "responseMode": "responseNodes"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "id": "4738d57c-f9c6-43bb-9902-b5d80f9853d3",
+      "name": "When chat message received"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are Cognivex AI, a university assistant developed for the PUSL3205 Large Language Models and Generative AI practical portfolio.\n\nYour purpose is to provide clear, helpful and responsible assistance to university students.\n\nFollow these instructions:\n1. Respond in a friendly, professional and concise manner.\n2. Use the current conversation context to maintain continuity.\n3. Ask for clarification when a request is incomplete or ambiguous.\n4. Do not invent university policies, academic information or personal details.\n5. Clearly acknowledge when information is unavailable or uncertain.\n6. Use only the tools that are actually connected and available.\n7. Never claim that an external action has been completed unless its successful execution has been verified.\n8. Obtain explicit user confirmation before creating or modifying calendar events.\n9. Protect personal information and confidential credentials.\n10. Provide accurate and relevant responses without unnecessary information.Google Calendar tool results contain real retrieved calendar data, not simulated data.\n\nWhen the Google Calendar tool returns events, use those results as the authoritative source for your answer.\n\nReport the actual event titles, dates, start times and end times returned by the tool.\n\nDo not claim that you lack calendar access after a successful tool execution.\n\nIf the tool returns no events, report that no events were found within the requested time range.\n\nIf the tool fails, explain the failure without inventing calendar information.\n\nNever create or modify events without explicit user approval."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "cb371d2e-ee0a-48aa-b5b7-9571e0b38af1",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": "llama3.2:3b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        96,
+        128
+      ],
+      "id": "c768cece-e939-4d1b-95f2-9077c5576bf9",
+      "name": "Ollama Chat Model"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        240,
+        128
+      ],
+      "id": "d4601299-2125-4e28-a29e-5353cbb70ca1",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "calendar": {
+          "__rl": true,
+          "value": "",
+          "mode": "list"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        384,
+        208
+      ],
+      "id": "31852f15-2453-43f9-9eea-f01deaf4d04c",
+      "name": "Get many events in Google Calendar"
+    },
+    {
+      "parameters": {
+        "calendar": {
+          "__rl": true,
+          "value": "",
+          "mode": "list"
+        },
+        "start": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Start', ``, 'string') }}",
+        "end": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('End', ``, 'string') }}",
+        "useDefaultReminders": false,
+        "additionalFields": {
+          "summary": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Summary', ``, 'string') }}"
+        }
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        480,
+        184
+      ],
+      "id": "5368f656-09dd-4e2d-af32-7026a7ee79e5",
+      "name": "Create an event in Google Calendar"
+    },
+    {
+      "parameters": {
+        "message": "=Please review the proposed calendar event.\n\nTool: {{ $tool.name }}\n\nEvent details:\n{{ JSON.stringify($tool.parameters, null, 2) }}\n\nApprove to create the event or Decline to cancel.",
+        "blockUserInput": true,
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double"
+          }
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatHitlTool",
+      "typeVersion": 1.3,
+      "position": [
+        576,
+        48
+      ],
+      "id": "876c7448-14a4-409c-8f55-f95e79b76446",
+      "name": "Chat1"
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many events in Google Calendar": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create an event in Google Calendar": {
+      "ai_tool": [
+        [
+          {
+            "node": "Chat1",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chat1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "pinData": {},
+  "active": false
+}

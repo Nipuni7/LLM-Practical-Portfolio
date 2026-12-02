@@ -9,7 +9,6 @@
 | Assessment | P1 - Individual Practical Portfolio |
 | Degree | BSc (Hons) Data Science |
 | Institution | NSBM Green University / University of Plymouth |
-| Academic Year | 2026/2027 |
 
 ---
 
@@ -23,19 +22,24 @@ Rather than focusing solely on successful implementation, I have also examined t
 
 ## 2. Learning Progression
 
+The laboratory activities follow a structured progression from machine learning foundations to advanced generative AI systems and intelligent automation.
+
 ```mermaid
 flowchart TD
-    A["Lab 01: Traditional Machine Learning"]
-    B["Lab 02: AI Application Design"]
-    C["Lab 03: Transformer Language Modelling"]
-    D["Lab 04: Parameter-Efficient Fine-Tuning"]
-    E["Lab 05: Retrieval-Augmented Generation"]
-    F["Lab 06: AI Agents and Workflow Automation"]
+    A["01 · Machine Learning Foundations<br/>Text Classification & Evaluation"]
+    B["02 · AI Application Design<br/>User-Centred AI Solutions"]
+    C["03 · Language Model Development<br/>Transformer Architecture"]
+    D["04 · Model Adaptation<br/>LoRA & QLoRA Fine-Tuning"]
+    E["05 · Knowledge-Grounded Generation<br/>Retrieval-Augmented Generation"]
+    F["06 · Agentic AI & Automation<br/>Tool Integration & Human Oversight"]
 
     A --> B --> C --> D --> E --> F
+
+    classDef stage fill:#f1f5f9,stroke:#64748b,color:#1e293b,stroke-width:1px;
+    class A,B,C,D,E,F stage;
 ```
 
-The laboratory sequence provided a foundation in text representation and classification before progressing towards language model development, domain adaptation, knowledge retrieval and tool-based AI systems.
+This progression connects theoretical understanding with practical implementation, critical evaluation and responsible AI development.
 
 ## 3. Laboratory Portfolio
 
@@ -349,4 +353,4 @@ My overall learning outcomes, technical challenges, critical observations and fu
 
 **PUSL3205 - Large Language Models and Generative AI**
 
-*Individual Practical Portfolio | Academic Year 2026/2027*
+*Individual Practical Portfolio*
